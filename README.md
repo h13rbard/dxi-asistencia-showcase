@@ -23,7 +23,7 @@
   <em>Repositorio público de arquitectura, galería y documentación funcional. El código fuente es propietario y vive en un repositorio privado.</em>
 </p>
 
----
+-* **Casos de uso detallados:** [docs/casos-de-uso.md](./docs/casos-de-uso.md)--
 
 ## ¿Qué problema resuelve?
 
