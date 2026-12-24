@@ -154,10 +154,23 @@ El sistema implementa cinco perfiles de usuario más un canal de automatización
 | **Infraestructura** | Linux, Podman, Nginx (HTTPS / reverse proxy) |
 | **Seguridad y cumplimiento** | JWT en cookies `HttpOnly`, RBAC por middleware y extractor, TOTP, Haversine GPS, sellos SHA-256, consentimiento biométrico LFPDPPP |
 
+--- 
+
+## Arquitectura y flujos
+
+### Arquitectura general del sistema
+![Arquitectura del sistema dxi-asistencia](./assets/diagrams/arquitectura-sistema.svg)
+
+### Flujo anti-suplantación (QR TOTP + Geocerca GPS)
+![Flujo de checaje con QR TOTP y geocerca Haversine](./assets/diagrams/flujo-qr-geocerca.svg)
+
+### Alertas resilientes (Transactional Outbox + n8n)
+![Flujo Transactional Outbox con worker Rust y n8n](./assets/diagrams/flujo-outbox-n8n.svg)
+
 ---
 
 ## Estado del proyecto y demostraciones
 
 * **Estado:** Core funcional y matriz RBAC verificada (`137/137` pruebas en verde). En preparación para despliegue productivo unificado bajo HTTPS con Podman y Nginx.
 * **¿Te interesa una demo en vivo, implementación a medida o hablar sobre el perfil técnico?**
-  * Desarrollado por **CORE-76 CONSULTING** — [core-76.com](https://core-76.com)
+  * Desarrollado por **CORE-76 CONSULTING** — [core-77.com](https://core-76.com)
